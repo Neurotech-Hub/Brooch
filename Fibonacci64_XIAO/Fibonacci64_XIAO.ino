@@ -15,6 +15,8 @@
   Open Serial Monitor, then use the commands listed in printHelp().
 */
 
+// Seeed nRF52 Boards does not link USB Serial unless the sketch includes this.
+#include <Adafruit_TinyUSB.h>
 #include <FastLED.h>
 
 FASTLED_USING_NAMESPACE
